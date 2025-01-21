@@ -1,0 +1,97 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;  
+    height: 100vh;
+    background-color: rgb(0, 0, 255);
+    align-items: center;
+    justify-content: center;
+}
+nav{
+    display: flex;
+    background-color: aliceblue;
+    padding: 10px;
+    border-radius: 10px;
+    width: 250px;
+    height: 70px;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+nav > div{
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+ul{
+    display: flex;
+    position: relative;
+
+}
+li{
+    margin: 30px;
+    position: relative;
+    list-style-type: none;
+}
+
+li a{
+    text-decoration: none;
+    font-size: 25px;
+    position: relative;
+    justify-content: center;
+    align-items: center;    
+    display: flex;
+    transition: 0.2s;
+    color: rgb(0, 0, 255);
+}
+i{
+    position: absolute;
+}
+a:hover{
+    scale: 1.5;
+    transform: translate();
+}
+a i.active{
+    opacity: 0;
+    transition: .8s;
+}
+.active-item i:nth-child(2){
+    opacity: 1;
+    
+}
+.indicador{
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    bottom: -10px;
+    left: 20px;
+    background-color: rgb(0, 0, 255);
+    border-top-right-radius: 50%;
+    border-top-left-radius: 50%;
+    transition: .6s;
+}
+.indicador::before{
+    content: "";
+    position: absolute;
+    left: -19px;
+    width: 22px;
+    height: 22px;
+    bottom: 5%;
+    background: aliceblue;
+    border-bottom-right-radius: 28px;
+    box-shadow: 0 10px 0 rgb(0, 0, 255);
+}
+.indicador::after{
+    content: "";
+    position: absolute;
+    right: -19px;
+    width: 22px;
+    height: 22px;
+    bottom: 5%;
+    background: #fff;
+    border-bottom-left-radius: 28px;
+    box-shadow: 0 10px 0 rgb(0, 0, 255);
+}
